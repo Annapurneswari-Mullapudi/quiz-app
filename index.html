@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg">
+
+    <!--  Home Page -->
+    <div class="quiz-card" id="home-page">
+      <header class="card-header">
+        <h1>Quiz App</h1>
+        <hr>
+      </header>
+      <main class="card-body home-body">
+        <h2>Welcome to the Quiz!</h2>
+        <p>Test your knowledge and see how many questions you can answer correctly.</p>
+        <button id="start-btn" class="btn-next">Start Quiz</button>
+      </main>
+    </div>
+
+    <!--  Quiz Page -->
+    <div class="quiz-card" id="quiz-card" style="display:none;">
+      <header class="card-header">
+        <h1>Quiz App</h1>
+        <div class="timer">⏰ <span id="timer">10</span>s</div>
+        <hr>
+      </header>
+
+      <main class="card-body">
+        <div id="question">
+            <h2 class="question-num" id="question-num">1.</h2>
+            <h2 class="question-text" id="question-text">Sample question appears here</h2>
+        </div>
+
+        <div id="options" class="options"></div>
+
+        <div class="controls">
+          <button id="next-btn" class="btn-next" disabled>Next</button>
+        </div>
+
+        <div class="progress" id="progress">0 of 0 questions</div>
+      </main>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
